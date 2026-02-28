@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简历 - 陈思</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #546e7a;
+            --accent-color: #3498db;
+            --bg-color: #f8fafc;
+            --text-color: #334155;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            border-radius: 12px;
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 32px;
+            color: var(--primary-color);
+        }
+
+        .contact-info {
+            text-align: right;
+            font-size: 14px;
+            color: var(--secondary-color);
+        }
+
+        section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            font-size: 18px;
+            color: var(--primary-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 12px;
+            margin-bottom: 20px;
+            background: #f1f5f9;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+
+        .summary-box {
+            background: #eff6ff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+
+        .experience-item {
+            margin-bottom: 25px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .item-title {
+            font-weight: bold;
+            font-size: 17px;
+            color: #1e293b;
+        }
+
+        .project-link {
+            font-size: 12px;
+            color: var(--accent-color);
+            text-decoration: none;
+            border: 1px solid var(--accent-color);
+            padding: 1px 8px;
+            border-radius: 4px;
+        }
+
+        /* 仅为 Bot 保留的图片展示 */
+        .bot-image-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin: 15px 0;
+        }
+
+        .screenshot-card {
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .screenshot-card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            display: block;
+            background: #f1f5f9;
+        }
+
+        .img-caption {
+            font-size: 11px;
+            color: #64748b;
+            text-align: center;
+            padding: 4px;
+            background: #fff;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 8px 0;
+        }
+
+        li {
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f8fafc;
+            width: 25%;
+        }
+
+        @media (max-width: 600px) {
+            .bot-image-grid { grid-template-columns: 1fr; }
+            header { flex-direction: column; align-items: flex-start; }
+            .contact-info { text-align: left; margin-top: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div>
+            <h1>陈思</h1>
+            <div style="color: var(--accent-color); font-weight: bold; margin-top: 5px;">大二计算机科学 </div>
+        </div>
+        <div class="contact-info">
+            <span>红河学院</span><br>
+            <span>QQ: 3416795063 | 📞 13099815181</span>
+        </div>
+    </header>
+
+    <section>
+        <h2>专业摘要</h2>
+        <div class="summary-box">
+            独立开发者，精通 <strong>Java 后端开发</strong>与 <strong>MySQL</strong>，具备从需求分析到自动化部署（CI/CD）的全链路交付能力。
+            擅长利用 Gemini/Trae/Cursor 等 AI 工具加速开发流程，能快速上手新技术并解决复杂调试问题。
+            <br>👉 <a href="https://3255769520.github.io/SmartSearch/" target="_blank">点击查看我的开发过程与技术日志</a>
+        </div>
+    </section>
+
+    <section>
+        <h2>核心项目展示</h2>
+        
+        <div class="experience-item">
+            <div class="item-header">
+                <span class="item-title">ClawdBot连接QQ</span>
+            </div>
+            
+            <div class="bot-image-grid">
+                <div class="screenshot-card">
+                    <img src="Screenshot_2026-02-28-13-37-13-080_com.tencent.mo.jpg" alt="机器人交互">
+                    <div class="img-caption">对话演示</div>
+                </div>
+                <div class="screenshot-card">
+                    <img src="image.png" alt="后台日志">
+                    <div class="img-caption">阿里云服务器部署的clawdbot</div>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <span class="item-title">SmartSearch | 智能搜索系统</span>
+                <a href="https://github.com/3255769520/SmartSearch" class="project-link">GitHub 源码 →</a>
+            </div>
+            <ul>
+                <li>主导 Java 后端分层架构设计，跑通基于 <strong>GitHub Actions</strong> 的自动化集成与发布流水线。</li>
+                <li>通过索引优化与 SQL 调优降低核心查询延迟，并利用 Gemini 自动生成全场景测试用例，显著提升系统稳定性。</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="item-header">
+                <span class="item-title">CangqiongTakeOut | 业务系统实战</span>
+                <a href="https://github.com/3255769520/CangQiongTakeout" class="project-link">GitHub 源码 →</a>
+            </div>
+            <ul>
+                <li>独立完成 RESTful 风格的订单与支付管理模块，设计并实现事务边界控制，保障数据最终一致性。</li>
+                <li>配合前端完成复杂业务逻辑联调，实现了从下单到支付流转的完整闭环。</li>
+            </ul>
+        </div>
+    </section>
+
+    <section>
+        <h2>核心技能</h2>
+        <table>
+            <tr>
+                <th>后端/运维</th>
+                <td>Java, MySQL 优化, GitHub Actions (CI/CD), Linux 运维基础</td>
+            </tr>
+            <tr>
+                <th>Bot 协议</th>
+                <td>OneBot/Lagrange 协议对接, 异步并发处理, 自动化脚本编写</td>
+            </tr>
+            <tr>
+                <th>AI 工具链</th>
+                <td>Gemini (用例生成), Trae (高效编码), Cursor (辅助重构)</td>
+            </tr>
+            <tr>
+                <th>软技能</th>
+                <td>独立交付闭环思维、技术文档撰写、敏捷问题拆解</td>
+            </tr>
+        </table>
+    </section>
+</div>
+
+</body>
+</html>
